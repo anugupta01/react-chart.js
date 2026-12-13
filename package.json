@@ -5,9 +5,9 @@
   "keywords": [],
   "main": "src/index.js",
   "dependencies": {
-    "chart.js": "^4.6.1",
+    "chart.js": "^4.6.3",
     "react": "^19.3.1",
-    "react-chartjs-2": "^5.3.1",
+    "react-chartjs-2": "^6.0.0",
     "react-dom": "^19.3.1",
     "react-scripts": "^5.0.1"
   },
